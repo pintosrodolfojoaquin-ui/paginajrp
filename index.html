@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="stiles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+ <header>
+    <h1>Joaquin Pintos</h1>
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicio">Servicio</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+            <li><a href="#portafolio">Portafolio</a></li>
+        </ul>
+    </nav>
+    <div>
+        <button class="btnempezar">Empezar proyecto</button>
+    </div>
+ </header>  
+
+<!-- Sección Hero -->
+<section class="hero-section">
+    <div class="container">
+        <div class="hero-content">
+            <h2 class="hero-title">Páginas web que convierten visitas en clientes</h2>
+            <p class="hero-subtitle">Creamos experiencias digitales de alto impacto. Branding, diseño UX y desarrollo profesional.</p>
+            <button class="btn-hero">Descubre nuestros servicios</button>
+        </div>
+    </div>
+</section>
+
+<!-- Sección de Servicios -->
+<section class="services-section">
+    <div class="container">
+        <h2 class="section-title">Nuestros Servicios</h2>
+        <div class="cards-grid">
+            <div class="card card-custom">
+                <div class="card-body">
+                    <h5 class="card-title">Mesa Gournet</h5>
+                    <p class="card-text">Cocreador del proyecto "Mesa Gournet", el cual entregaba informacion sobre recetas gastronomicas y mas.</p>
+                </div>
+                <img src="img/2.jpg" class="card-img-bottom" alt="Servicio Premium" style="object-fit: cover; height: 250px;">
+            </div>
+
+            <div class="card card-custom">
+                <div class="card-body">
+                    <h5 class="card-title">Deportes Now</h5>
+                    <p class="card-text">Creador del proyecto, "Deportas Now", foro informatico historico en la deportes, tanto de futbol, voley, rugby.</p>
+                </div>
+                <img src="img/3.jpg" class="card-img-bottom" alt="Diseño y Desarrollo" style="object-fit: cover; height: 250px;">
+            </div>
+
+            <div class="card card-custom">
+                <div class="card-body">
+                    <h5 class="card-title">Alquila-YA!</h5>
+                    <p class="card-text">La mas revolucionaria plataforma de alquiler de bienes raices del mercado, con características únicas.</p>
+                </div>
+                <img src="img/1.jpg" class="card-img-bottom" alt="Consultoría Digital" style="object-fit: cover; height: 250px;">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Sección de Contacto -->
+<section class="contact-section">
+    <div class="container">
+        <h2 class="section-title">¡Contactame y ten por seguro mi respuesta!</h2>
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h3>¿Listo para empezar tu proyecto?</h3>
+                <p>Rellena el formulario y nos pondremos en contacto contigo lo antes posible. Estamos emocionados por ayudarte a crear experiencias digitales excepcionales.</p>
+
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div class="contact-text">
+                            <strong>Email</strong><br>
+                            <a href="mailto:joaquin.pintos@gmail.com">joaquin.pintos@gmail.com</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📱</div>
+                        <div class="contact-text">
+                            <strong>Teléfono</strong><br>
+                            <a href="tel:+5491123456789">+54 9 11 2345-6789</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-text">
+                            <strong>Ubicación</strong><br>
+                            Buenos Aires, Argentina
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">⏰</div>
+                        <div class="contact-text">
+                            <strong>Horario de atención</strong><br>
+                            Lunes a Viernes: 9:00 - 18:00<br>
+                            Sábados: 10:00 - 14:00
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Nombre completo</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo electrónico</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Teléfono</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensaje</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Enviar mensaje</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer-section">
+    <div class="container">
+        <p>&copy; 2026 Joaquin Pintos. Todos los derechos reservados.</p>
+        <p>Creando experiencias digitales de alto impacto</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<script src="java.js"></script>
+</body>
+</html>
